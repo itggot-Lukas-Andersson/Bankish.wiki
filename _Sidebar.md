@@ -1,8 +1,8 @@
 ### Idé ###
    * [Idé](https://github.com/itggot-Lukas-Andersson/Bankish/wiki)
 
-###Målanalys ###
-   *[Företag](https://github.com/itggot-Lukas-Andersson/Bankish/wiki/M%C3%A5lanalys#f%C3%B6retag) 
+### Målanalys ###
+   * [Företag](https://github.com/itggot-Lukas-Andersson/Bankish/wiki/M%C3%A5lanalys#f%C3%B6retag) 
    * [Målgrupper och deras mål](https://github.com/itggot-Lukas-Andersson/Bankish/wiki/M%C3%A5lanalys#m%C3%A5lgrupper-och-deras-m%C3%A5l)
    * [Företagets mål](https://github.com/itggot-Lukas-Andersson/Bankish/wiki/M%C3%A5lanalys#f%C3%B6retagets-m%C3%A5l)
    * [Eventuella konflikter mellan målen](https://github.com/itggot-Lukas-Andersson/Bankish/wiki/M%C3%A5lanalys#eventuella-konflikter-mellan-m%C3%A5len)
