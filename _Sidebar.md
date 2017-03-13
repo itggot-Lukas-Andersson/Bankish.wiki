@@ -11,6 +11,5 @@
 
 ### Personas & Scenarios ###
    * [Maria](https://github.com/itggot-Lukas-Andersson/Bankish/wiki/Personas-&-Scenarios#maria)
-   * 
-   * 
+   * [Tobbe](https://github.com/itggot-Lukas-Andersson/Bankish/wiki/Personas-&-Scenarios#tobbe)
    * 
