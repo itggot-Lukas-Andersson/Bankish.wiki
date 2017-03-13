@@ -1,5 +1,5 @@
 ### Idé ###
-   *[Idé]
+   *[Idé](https://github.com/itggot-Lukas-Andersson/Bankish/wiki)
 
 ### Målanalys ###
    * [Företag](https://github.com/itggot-Lukas-Andersson/Bankish/wiki/M%C3%A5lanalys#f%C3%B6retag) 
