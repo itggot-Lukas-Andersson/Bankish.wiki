@@ -12,7 +12,7 @@ Maria kommer hem efter en lång arbetsdag och möter upp sina söner i köket. S
 
 ![Tobbe](http://i.imgur.com/8e1H9oY.jpg)
 
-Tobbe är
+Tobbe är go grabb p
 
 
 
@@ -21,4 +21,6 @@ Tobbe är
 
 ![Lars](http://i.imgur.com/0RAX7kK.jpg)
 
-Lars är
+Lars har just fyllt 33 år och jobbar som kock på en fin restaurang i centrum av Stockholm. Han drar idag runt 32.000 kr efter skatt i månaden som han ofta spenderar vilt. Han har just nu varken barn eller sambo utan bor ensam i en lägenhet. Hans levnadsstil är fylld av att festa och att äta ute på dyra restauranger, han tenderar även att köpa mer än vad han behöver för att visa att han har ackumulerat kapital med bravur. Hans största dröm är att om några år åka iväg på stora festivaler med hans vänner för att festa. Men för att klara av dessa kostnader behöver han veta vart alla pengar tar vägen idag.
+
+Lars kommer hem en fredag efter en lång kväll på jobbet. Han tänker genast på vad han ska göra i helgen och vilka restauranger han ska besöka, men kommer sedan på att han borde lägga undan lite pengar för att åka på festival i sommar. Han öppnar upp bank appen och ser direkt budget, han trycker sig in och märker att han kan lägga upp en budget med sparande i ett av elementen för att lägga undan pengar till festivalen. Han lägger upp en budget där "festival" är en av elementen i budgeten och bestämmer sig för att följa denna budget i tre månader.
