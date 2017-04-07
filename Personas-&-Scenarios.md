@@ -12,7 +12,9 @@ Maria kommer hem efter en lång arbetsdag och möter upp sina söner i köket. S
 
 ![Tobbe](http://i.imgur.com/8e1H9oY.jpg)
 
-Tobbe är go grabb p
+Tobbe är en härligt gubbe på 56 bast som jobbar nere på varvet. Han har två barn samt en fru som alla bor tillsammans i en lägenhet centralt i Göteborg. Han tjänar helt okej och går runt varje månad samt har även råd att unna sig restaurangbesök och liknande lite då och då. Varken han eller någon i hans familj har just nu någon hobby som har någon slags medlemsavgift.
+
+Efter en lång fredag är Tobbe påväg hem och känner att han inte vill laga mat. Han vill även ha något gott att äta då det nu är helg. Han märker dock att han inte har så mycket pengar kvar för månaden och undrar då var alla pengar har tagit vägen. Han öppnar bankappen samt går in på transaktioner för att se sina senaste transaktioner. Där ser han att han har varit ovanligt mycket ute det senaste och kommer fram till att det är därför han inte har så mycket pengar kvar.
 
 
 
