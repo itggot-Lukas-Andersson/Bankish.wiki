@@ -1,10 +1,3 @@
-Snabb åtkomst till saldo.
-lätt kunna se utgifter samt inkomst + tid och datum för alla transaktioner.
-Kunna spärra kontot ifall kort skulle vara stulet.
-ev. låna pengar samt kolla lån/skulder direkt i app med avbetalningsplan.
-
-Låna ut pengar till privatpersoner.
-Försöka få fler kunder, därför ha bra gränssnitt för att locka in folk.
 
 ## Företag
 Företaget som kommer stå bakom denna app när den är färdig är så klart en bank. Appen kommer funka som ett verktyg för privatpersoner att kolla upp saker dom vill veta från bankens håll så som saldo samt transaktioner. Man ska även kunna sätta upp en budget samt följa den för att se hur det går under månaden.
