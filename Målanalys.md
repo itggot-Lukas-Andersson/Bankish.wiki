@@ -17,10 +17,4 @@ Först och främst vill företaget självklart tjäna pengar. Detta kan ske på 
 
 ## Eventuella konflikter mellan målen
 Ett av målen mot privatpersoner är ju att man ska kunna sätta upp en budget samt följa den för att se hur det går. Ett problem här är att man samtidigt försöker göra det så lätt som möjligt att låna pengar. Om någon lånar pengar så är det ofta dom hamnar i en dålig ekonomisk situation efteråt. Därför tror jag att faktumet att banken fokuserar på att man ska kunna hålla en budget och så vidare men samtidigt vill låna ut pengar är lite dubbelmoral. Detta eftersom man både försöker få dom att låna pengar för att tjäna på dom men samtidigt marknadsföra som att man vill att dom ska klara ekonomin och lätt kunna hantera en budget.
-
-## Lärdomar & reflektioner
-Vad har ni lärt er av uppgiften? (inte nödvändigtvis kopplat till gränssnittsdesign). Finns det
-något ni skulle göra annorlunda nästa gång?
-
-## Utvecklingsområden
-Finns det något ni vill lära er mer om?
+ mer om?
