@@ -13,3 +13,6 @@
    * [Maria](https://github.com/itggot-Lukas-Andersson/Bankish/wiki/Personas-&-Scenarios#maria)
    * [Tobbe](https://github.com/itggot-Lukas-Andersson/Bankish/wiki/Personas-&-Scenarios#tobbe)
    * [Lars](https://github.com/itggot-Lukas-Andersson/Bankish/wiki/Personas-&-Scenarios#lars)
+
+### Stilguide ###
+   * [Stilguide](https://github.com/itggot-Lukas-Andersson/Bankish/wiki)
