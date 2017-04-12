@@ -16,3 +16,6 @@
 
 ### Stilguide ###
    * [Stilguide](https://github.com/itggot-Lukas-Andersson/Bankish/wiki/Stilguide#stilguide)
+   * [Stilguide](https://github.com/itggot-Lukas-Andersson/Bankish/wiki/Stilguide#stilguide)
+   * [Stilguide](https://github.com/itggot-Lukas-Andersson/Bankish/wiki/Stilguide#stilguide)
+   * [Stilguide](https://github.com/itggot-Lukas-Andersson/Bankish/wiki/Stilguide#stilguide)
