@@ -15,7 +15,7 @@
    * [Lars](https://github.com/itggot-Lukas-Andersson/Bankish/wiki/Personas-&-Scenarios#lars)
 
 ### Stilguide ###
-   * [Stilguide](https://github.com/itggot-Lukas-Andersson/Bankish/wiki/Stilguide#stilguide)
+   * [Ikoner](https://github.com/itggot-Lukas-Andersson/Bankish/wiki/Stilguide#ikoner)
    * [Stilguide](https://github.com/itggot-Lukas-Andersson/Bankish/wiki/Stilguide#stilguide)
    * [Stilguide](https://github.com/itggot-Lukas-Andersson/Bankish/wiki/Stilguide#stilguide)
    * [Stilguide](https://github.com/itggot-Lukas-Andersson/Bankish/wiki/Stilguide#stilguide)
