@@ -16,6 +16,6 @@
 
 ### Stilguide ###
    * [Ikoner](https://github.com/itggot-Lukas-Andersson/Bankish/wiki/Stilguide#ikoner)
-   * [Stilguide](https://github.com/itggot-Lukas-Andersson/Bankish/wiki/Stilguide#stilguide)
-   * [Stilguide](https://github.com/itggot-Lukas-Andersson/Bankish/wiki/Stilguide#stilguide)
-   * [Stilguide](https://github.com/itggot-Lukas-Andersson/Bankish/wiki/Stilguide#stilguide)
+   * [Knappar](https://github.com/itggot-Lukas-Andersson/Bankish/wiki/Stilguide#knappar)
+   * [Lista](https://github.com/itggot-Lukas-Andersson/Bankish/wiki/Stilguide#lista)
+   * [Brödtext](https://github.com/itggot-Lukas-Andersson/Bankish/wiki/Stilguide#br%C3%B6dtext)
